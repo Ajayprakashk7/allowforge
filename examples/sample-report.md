@@ -13,15 +13,15 @@
 - `Bash(git status:*)` — saves ~14 prompts; 14 approved/prompted, worst risk read; e.g. `git status --short`
 - `Bash(npm test:*)` — saves ~12 prompts; 12 approved/prompted, worst risk workspace-write; e.g. `npm test`
 - `Bash(git diff:*)` — saves ~9 prompts; 9 approved/prompted, worst risk read; e.g. `git diff src/index.ts`
-- `Bash(npm run:*)` — saves ~8 prompts; 8 approved/prompted, worst risk workspace-write; e.g. `npm run build`
+- `Bash(npm run build)` — saves ~8 prompts; 8 identical approved/prompted; wildcard Bash(npm run:*) refused as too broad; e.g. `npm run build`
 - `Bash(ls:*)` — saves ~7 prompts; 7 approved/prompted, worst risk read; e.g. `ls -la src`
 - `Bash(git log:*)` — saves ~6 prompts; 6 approved/prompted, worst risk read; e.g. `git log --oneline -5`
 - `Bash(git add:*)` — saves ~6 prompts; 6 approved/prompted, worst risk workspace-write; e.g. `git add src/index.ts`
-- `Bash(grep:*)` — saves ~5 prompts; 5 approved/prompted, worst risk read; e.g. `grep -rn TODO src`
+- `Bash(grep -rn TODO src)` — saves ~5 prompts; 5 identical approved/prompted; wildcard Bash(grep:*) refused as too broad; e.g. `grep -rn TODO src`
 - `Bash(git commit:*)` — saves ~5 prompts; 5 approved/prompted, worst risk workspace-write; e.g. `git commit -m fix`
 - `Bash(gh pr list:*)` — saves ~4 prompts; 4 approved/prompted, worst risk read; e.g. `gh pr list`
 - `Bash(docker ps:*)` — saves ~3 prompts; 3 approved/prompted, worst risk read; e.g. `docker ps`
-- `Bash(kubectl get:*)` — saves ~3 prompts; 3 approved/prompted, worst risk read; e.g. `kubectl get pods`
+- `Bash(kubectl get pods)` — saves ~3 prompts; 3 identical approved/prompted; wildcard Bash(kubectl get:*) refused as too broad; e.g. `kubectl get pods`
 
 ## Kept as ask (never auto-allowed)
 

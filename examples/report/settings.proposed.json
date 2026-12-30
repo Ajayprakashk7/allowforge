@@ -8,12 +8,11 @@
       "Bash(git diff:*)",
       "Bash(git log:*)",
       "Bash(git status:*)",
-      "Bash(grep:*)",
-      "Bash(kubectl get:*)",
+      "Bash(grep -rn TODO src)",
+      "Bash(kubectl get pods)",
       "Bash(ls:*)",
-      "Bash(npm run:*)",
+      "Bash(npm run build)",
       "Bash(npm test:*)",
-      "Bash(python3:*)",
       "Bash(unused-tool:*)"
     ],
     "ask": [
@@ -22,8 +21,7 @@
       "Bash(gh pr merge:*)",
       "Bash(git push:*)",
       "Bash(npm install:*)",
-      "Bash(python3:*)",
-      "Bash(rm:*)"
+      "Bash(python3:*)"
     ],
     "deny": [
       "Bash(rm:*)"

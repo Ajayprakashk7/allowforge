@@ -45,16 +45,14 @@
       },
       {
         "action": "allow",
-        "pattern": "Bash(npm run:*)",
-        "prefix": "npm run",
+        "pattern": "Bash(npm run build)",
+        "prefix": "npm run build",
         "count": 8,
         "examples": [
-          "npm run build",
-          "npm run build",
           "npm run build"
         ],
-        "widest": "npm run",
-        "rationale": "8 approved/prompted, worst risk workspace-write"
+        "widest": "npm run build",
+        "rationale": "8 identical approved/prompted; wildcard Bash(npm run:*) refused as too broad"
       },
       {
         "action": "allow",
@@ -97,16 +95,14 @@
       },
       {
         "action": "allow",
-        "pattern": "Bash(grep:*)",
-        "prefix": "grep",
+        "pattern": "Bash(grep -rn TODO src)",
+        "prefix": "grep -rn TODO src",
         "count": 5,
         "examples": [
-          "grep -rn TODO src",
-          "grep -rn TODO src",
           "grep -rn TODO src"
         ],
-        "widest": "grep",
-        "rationale": "5 approved/prompted, worst risk read"
+        "widest": "grep -rn TODO src",
+        "rationale": "5 identical approved/prompted; wildcard Bash(grep:*) refused as too broad"
       },
       {
         "action": "allow",
@@ -149,16 +145,14 @@
       },
       {
         "action": "allow",
-        "pattern": "Bash(kubectl get:*)",
-        "prefix": "kubectl get",
+        "pattern": "Bash(kubectl get pods)",
+        "prefix": "kubectl get pods",
         "count": 3,
         "examples": [
-          "kubectl get pods",
-          "kubectl get pods",
           "kubectl get pods"
         ],
-        "widest": "kubectl get",
-        "rationale": "3 approved/prompted, worst risk read"
+        "widest": "kubectl get pods",
+        "rationale": "3 identical approved/prompted; wildcard Bash(kubectl get:*) refused as too broad"
       }
     ],
     "ask": [
@@ -329,7 +323,7 @@
         "saves": 9
       },
       {
-        "pattern": "Bash(npm run:*)",
+        "pattern": "Bash(npm run build)",
         "saves": 8
       },
       {
@@ -345,7 +339,7 @@
         "saves": 6
       },
       {
-        "pattern": "Bash(grep:*)",
+        "pattern": "Bash(grep -rn TODO src)",
         "saves": 5
       },
       {
@@ -361,7 +355,7 @@
         "saves": 3
       },
       {
-        "pattern": "Bash(kubectl get:*)",
+        "pattern": "Bash(kubectl get pods)",
         "saves": 3
       }
     ]
