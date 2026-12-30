@@ -1,6 +1,7 @@
 "use strict";
 const byId=id=>document.getElementById(id);
 document.querySelectorAll('button.copy').forEach(button=>{
+  button.hidden=false;
   button.addEventListener('click',async()=>{
     const value=button.parentElement.querySelector('code').textContent;
     try{await navigator.clipboard.writeText(value);button.textContent='Copied';}
@@ -31,3 +32,13 @@ async function refresh(){
   byId('freshness').textContent=count===3?'Live GitHub metadata • examples and documentation are pinned to '+metadata.sha.slice(0,8):count===0?'Published snapshot • live metadata unavailable':'Partially refreshed • unavailable fields retain published snapshot';
 }
 refresh();
+const replayButton=document.querySelector('.replay');replayButton.hidden=false;
+let replayTimeline;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+replayButton.addEventListener('click',()=>{
+  if(replayTimeline){replayTimeline.progress(1);replayTimeline.kill();}
+  if(!window.gsap||reduced.matches)return;
+  replayTimeline=gsap.timeline({defaults:{duration:.6,ease:'power2.out'}});
+  replayTimeline.fromTo('.bar-before',{scaleX:0},{scaleX:1,clearProps:'transform'}).fromTo('.bar-after',{scaleX:0},{scaleX:1,clearProps:'transform'},'.1').fromTo('.proof',{opacity:.25},{opacity:1,clearProps:'opacity'},'-.2');
+});
+reduced.addEventListener('change',()=>{if(replayTimeline){replayTimeline.progress(1);replayTimeline.kill();}});

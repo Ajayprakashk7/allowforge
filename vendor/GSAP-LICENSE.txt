@@ -1,0 +1,8 @@
+GSAP 3.15.1 — Copyright Webflow; all rights reserved. Third-party code
+is NOT covered by this site's MIT license.
+Original package: https://www.npmjs.com/package/gsap/v/3.15.1
+Standard No Charge GSAP License: https://gsap.com/standard-license/
+Effective April 30, 2025; last modified May 30, 2025.
+Usage here is limited to implementing website interface animations.
+The vendor file retains its proprietary notice. Please refer to the
+upstream license for all applicable terms and restrictions.
