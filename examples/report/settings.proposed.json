@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker ps:*)",
+      "Bash(gh pr list:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git status:*)",
+      "Bash(grep:*)",
+      "Bash(kubectl get:*)",
+      "Bash(ls:*)",
+      "Bash(npm run:*)",
+      "Bash(npm test:*)",
+      "Bash(python3:*)",
+      "Bash(unused-tool:*)"
+    ],
+    "ask": [
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(gh pr merge:*)",
+      "Bash(git push:*)",
+      "Bash(npm install:*)",
+      "Bash(python3:*)",
+      "Bash(rm:*)"
+    ],
+    "deny": [
+      "Bash(rm:*)"
+    ]
+  }
+}

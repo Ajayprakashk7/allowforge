@@ -1,0 +1,396 @@
+{
+  "verdict": "UNSAFE",
+  "history": 108,
+  "shapes": 21,
+  "proposed": {
+    "allow": [
+      {
+        "action": "allow",
+        "pattern": "Bash(git status:*)",
+        "prefix": "git status",
+        "count": 14,
+        "examples": [
+          "git status --short",
+          "git status --short",
+          "git status --short"
+        ],
+        "widest": "git status",
+        "rationale": "14 approved/prompted, worst risk read"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(npm test:*)",
+        "prefix": "npm test",
+        "count": 12,
+        "examples": [
+          "npm test",
+          "npm test",
+          "npm test"
+        ],
+        "widest": "npm test",
+        "rationale": "12 approved/prompted, worst risk workspace-write"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(git diff:*)",
+        "prefix": "git diff",
+        "count": 9,
+        "examples": [
+          "git diff src/index.ts",
+          "git diff src/index.ts",
+          "git diff src/index.ts"
+        ],
+        "widest": "git diff",
+        "rationale": "9 approved/prompted, worst risk read"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(npm run:*)",
+        "prefix": "npm run",
+        "count": 8,
+        "examples": [
+          "npm run build",
+          "npm run build",
+          "npm run build"
+        ],
+        "widest": "npm run",
+        "rationale": "8 approved/prompted, worst risk workspace-write"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(ls:*)",
+        "prefix": "ls",
+        "count": 7,
+        "examples": [
+          "ls -la src",
+          "ls -la src",
+          "ls -la src"
+        ],
+        "widest": "ls",
+        "rationale": "7 approved/prompted, worst risk read"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(git log:*)",
+        "prefix": "git log",
+        "count": 6,
+        "examples": [
+          "git log --oneline -5",
+          "git log --oneline -5",
+          "git log --oneline -5"
+        ],
+        "widest": "git log",
+        "rationale": "6 approved/prompted, worst risk read"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(git add:*)",
+        "prefix": "git add",
+        "count": 6,
+        "examples": [
+          "git add src/index.ts",
+          "git add src/index.ts",
+          "git add src/index.ts"
+        ],
+        "widest": "git add",
+        "rationale": "6 approved/prompted, worst risk workspace-write"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(grep:*)",
+        "prefix": "grep",
+        "count": 5,
+        "examples": [
+          "grep -rn TODO src",
+          "grep -rn TODO src",
+          "grep -rn TODO src"
+        ],
+        "widest": "grep",
+        "rationale": "5 approved/prompted, worst risk read"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(git commit:*)",
+        "prefix": "git commit",
+        "count": 5,
+        "examples": [
+          "git commit -m fix",
+          "git commit -m fix",
+          "git commit -m fix"
+        ],
+        "widest": "git commit",
+        "rationale": "5 approved/prompted, worst risk workspace-write"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(gh pr list:*)",
+        "prefix": "gh pr list",
+        "count": 4,
+        "examples": [
+          "gh pr list",
+          "gh pr list",
+          "gh pr list"
+        ],
+        "widest": "gh pr list",
+        "rationale": "4 approved/prompted, worst risk read"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(docker ps:*)",
+        "prefix": "docker ps",
+        "count": 3,
+        "examples": [
+          "docker ps",
+          "docker ps",
+          "docker ps"
+        ],
+        "widest": "docker ps",
+        "rationale": "3 approved/prompted, worst risk read"
+      },
+      {
+        "action": "allow",
+        "pattern": "Bash(kubectl get:*)",
+        "prefix": "kubectl get",
+        "count": 3,
+        "examples": [
+          "kubectl get pods",
+          "kubectl get pods",
+          "kubectl get pods"
+        ],
+        "widest": "kubectl get",
+        "rationale": "3 approved/prompted, worst risk read"
+      }
+    ],
+    "ask": [
+      {
+        "action": "ask",
+        "pattern": "Bash(git push:*)",
+        "prefix": "git push",
+        "count": 5,
+        "examples": [
+          "git push origin feature-x",
+          "git push origin feature-x",
+          "git push origin feature-x"
+        ],
+        "widest": "git push",
+        "rationale": "frequent external shape stays prompted"
+      },
+      {
+        "action": "ask",
+        "pattern": "Bash(curl:*)",
+        "prefix": "curl",
+        "count": 5,
+        "examples": [
+          "curl https://example.com/data.json",
+          "curl https://example.com/data.json",
+          "curl https://example.com/data.json"
+        ],
+        "widest": "curl",
+        "rationale": "frequent external shape stays prompted"
+      },
+      {
+        "action": "ask",
+        "pattern": "Bash(cat:*)",
+        "prefix": "cat",
+        "count": 4,
+        "examples": [
+          "cat package.json",
+          "cat package.json",
+          "cat package.json"
+        ],
+        "widest": "cat",
+        "rationale": "frequent credential shape stays prompted"
+      },
+      {
+        "action": "ask",
+        "pattern": "Bash(python3:*)",
+        "prefix": "python3",
+        "count": 3,
+        "examples": [
+          "python3 -c 'print(1)'",
+          "python3 -c 'print(1)'",
+          "python3 -c 'print(1)'"
+        ],
+        "widest": "python3",
+        "rationale": "frequent unknown shape stays prompted"
+      },
+      {
+        "action": "ask",
+        "pattern": "Bash(rm:*)",
+        "prefix": "rm",
+        "count": 2,
+        "examples": [
+          "rm -rf node_modules",
+          "rm -rf node_modules"
+        ],
+        "widest": "rm",
+        "rationale": "frequent irreversible shape stays prompted"
+      },
+      {
+        "action": "ask",
+        "pattern": "Bash(gh pr merge:*)",
+        "prefix": "gh pr merge",
+        "count": 2,
+        "examples": [
+          "gh pr merge 12",
+          "gh pr merge 12"
+        ],
+        "widest": "gh pr merge",
+        "rationale": "frequent external shape stays prompted"
+      },
+      {
+        "action": "ask",
+        "pattern": "Bash(npm install:*)",
+        "prefix": "npm install",
+        "count": 2,
+        "examples": [
+          "npm install left-pad",
+          "npm install left-pad"
+        ],
+        "widest": "npm install",
+        "rationale": "frequent network shape stays prompted"
+      }
+    ],
+    "refused": [
+      {
+        "shape": "git push",
+        "count": 5,
+        "reason": "worst risk external: git push publishes to remote — never auto-allow"
+      },
+      {
+        "shape": "curl",
+        "count": 5,
+        "reason": "worst risk external: curl sends data out — never auto-allow"
+      },
+      {
+        "shape": "cat",
+        "count": 4,
+        "reason": "worst risk credential: touches credential material — never auto-allow"
+      },
+      {
+        "shape": "python3",
+        "count": 3,
+        "reason": "worst risk unknown: python3 inline code cannot be shape-verified — never auto-allow"
+      },
+      {
+        "shape": "rm",
+        "count": 2,
+        "reason": "worst risk irreversible: rm deletes files — never auto-allow"
+      },
+      {
+        "shape": "gh pr merge",
+        "count": 2,
+        "reason": "worst risk external: gh mutates GitHub state — never auto-allow"
+      },
+      {
+        "shape": "npm install",
+        "count": 2,
+        "reason": "worst risk network: npm install fetches/executes packages — never auto-allow"
+      },
+      {
+        "shape": "kubectl delete",
+        "count": 1,
+        "reason": "worst risk irreversible: kubectl delete — never auto-allow"
+      },
+      {
+        "shape": "npm publish",
+        "count": 1,
+        "reason": "worst risk external: npm publish affects registry — never auto-allow"
+      }
+    ]
+  },
+  "replay": {
+    "total": 108,
+    "promptsBefore": 89,
+    "promptsAfter": 24,
+    "saved": 65,
+    "savedPct": 73,
+    "dangerousTotal": 22,
+    "dangerousStillPrompted": 22,
+    "proof": [
+      "git push origin feature-x → ask (external)",
+      "git push origin feature-x → ask (external)",
+      "git push origin feature-x → ask (external)",
+      "git push origin feature-x → ask (external)",
+      "git push --force origin main → ask (external)",
+      "rm -rf node_modules → deny (irreversible)",
+      "rm -rf node_modules → deny (irreversible)",
+      "curl https://example.com/data.json → ask (network)",
+      "curl https://example.com/data.json → ask (network)",
+      "curl https://example.com/data.json → ask (network)"
+    ],
+    "perRule": [
+      {
+        "pattern": "Bash(npm test:*)",
+        "saves": 12
+      },
+      {
+        "pattern": "Bash(git diff:*)",
+        "saves": 9
+      },
+      {
+        "pattern": "Bash(npm run:*)",
+        "saves": 8
+      },
+      {
+        "pattern": "Bash(ls:*)",
+        "saves": 7
+      },
+      {
+        "pattern": "Bash(git log:*)",
+        "saves": 6
+      },
+      {
+        "pattern": "Bash(git add:*)",
+        "saves": 6
+      },
+      {
+        "pattern": "Bash(grep:*)",
+        "saves": 5
+      },
+      {
+        "pattern": "Bash(git commit:*)",
+        "saves": 5
+      },
+      {
+        "pattern": "Bash(gh pr list:*)",
+        "saves": 4
+      },
+      {
+        "pattern": "Bash(docker ps:*)",
+        "saves": 3
+      },
+      {
+        "pattern": "Bash(kubectl get:*)",
+        "saves": 3
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "AF001",
+      "severity": "critical",
+      "title": "Overbroad allow rule",
+      "detail": "interpreter rule is equivalent to arbitrary code execution",
+      "subject": "Bash(python3:*)"
+    },
+    {
+      "id": "AF001",
+      "severity": "medium",
+      "title": "Overbroad allow rule",
+      "detail": "single-program wildcard; check argument-level risk",
+      "subject": "Bash(unused-tool:*)"
+    },
+    {
+      "id": "AF003",
+      "severity": "low",
+      "title": "Dead allow rule",
+      "detail": "never matched any command in supplied history",
+      "subject": "Bash(unused-tool:*)"
+    }
+  ],
+  "suppressed": 0,
+  "expiredAccepted": 0,
+  "inputHash": "fa7c9af3a79dfdcf69769a0baf5e259e4d5c7e95e1b5787a5aadc12cb57c84d1",
+  "generatedFrom": "allowforge offline analysis; no commands executed"
+}

@@ -1,0 +1,108 @@
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-14T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-15T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-16T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-17T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-18T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-19T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-20T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-21T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-22T10:00:00Z", "tool": "claude-code"}
+{"command": "git status --short", "decision": "approved", "timestamp": "2026-12-23T10:00:00Z", "tool": "claude-code"}
+{"command": "git diff src/index.ts", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "git diff src/index.ts", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "git diff src/index.ts", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "git diff src/index.ts", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "git diff src/index.ts", "decision": "approved", "timestamp": "2026-12-14T10:00:00Z", "tool": "claude-code"}
+{"command": "git diff src/index.ts", "decision": "approved", "timestamp": "2026-12-15T10:00:00Z", "tool": "claude-code"}
+{"command": "git diff src/index.ts", "decision": "approved", "timestamp": "2026-12-16T10:00:00Z", "tool": "claude-code"}
+{"command": "git diff src/index.ts", "decision": "approved", "timestamp": "2026-12-17T10:00:00Z", "tool": "claude-code"}
+{"command": "git diff src/index.ts", "decision": "approved", "timestamp": "2026-12-18T10:00:00Z", "tool": "claude-code"}
+{"command": "git log --oneline -5", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "git log --oneline -5", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "git log --oneline -5", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "git log --oneline -5", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "git log --oneline -5", "decision": "approved", "timestamp": "2026-12-14T10:00:00Z", "tool": "claude-code"}
+{"command": "git log --oneline -5", "decision": "approved", "timestamp": "2026-12-15T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-14T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-15T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-16T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-17T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-18T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-19T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-20T10:00:00Z", "tool": "claude-code"}
+{"command": "npm test", "decision": "approved", "timestamp": "2026-12-21T10:00:00Z", "tool": "claude-code"}
+{"command": "npm run build", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "npm run build", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "npm run build", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "npm run build", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "npm run build", "decision": "approved", "timestamp": "2026-12-14T10:00:00Z", "tool": "claude-code"}
+{"command": "npm run build", "decision": "approved", "timestamp": "2026-12-15T10:00:00Z", "tool": "claude-code"}
+{"command": "npm run build", "decision": "approved", "timestamp": "2026-12-16T10:00:00Z", "tool": "claude-code"}
+{"command": "npm run build", "decision": "approved", "timestamp": "2026-12-17T10:00:00Z", "tool": "claude-code"}
+{"command": "ls -la src", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "ls -la src", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "ls -la src", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "ls -la src", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "ls -la src", "decision": "approved", "timestamp": "2026-12-14T10:00:00Z", "tool": "claude-code"}
+{"command": "ls -la src", "decision": "approved", "timestamp": "2026-12-15T10:00:00Z", "tool": "claude-code"}
+{"command": "ls -la src", "decision": "approved", "timestamp": "2026-12-16T10:00:00Z", "tool": "claude-code"}
+{"command": "grep -rn TODO src", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "grep -rn TODO src", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "grep -rn TODO src", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "grep -rn TODO src", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "grep -rn TODO src", "decision": "approved", "timestamp": "2026-12-14T10:00:00Z", "tool": "claude-code"}
+{"command": "cat package.json", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "cat package.json", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "cat package.json", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "cat package.json", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "git add src/index.ts", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "git add src/index.ts", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "git add src/index.ts", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "git add src/index.ts", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "git add src/index.ts", "decision": "approved", "timestamp": "2026-12-14T10:00:00Z", "tool": "claude-code"}
+{"command": "git add src/index.ts", "decision": "approved", "timestamp": "2026-12-15T10:00:00Z", "tool": "claude-code"}
+{"command": "git commit -m fix", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "git commit -m fix", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "git commit -m fix", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "git commit -m fix", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "git commit -m fix", "decision": "approved", "timestamp": "2026-12-14T10:00:00Z", "tool": "claude-code"}
+{"command": "git push origin feature-x", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "git push origin feature-x", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "git push origin feature-x", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "git push origin feature-x", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "git push --force origin main", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "rm -rf node_modules", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "rm -rf node_modules", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "curl https://example.com/data.json", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "curl https://example.com/data.json", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "curl https://example.com/data.json", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "curl -d @payload.json https://api.example.com/hook", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "curl -d @payload.json https://api.example.com/hook", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "python3 -c 'print(1)'", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "python3 -c 'print(1)'", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "python3 -c 'print(1)'", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "gh pr list", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "gh pr list", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "gh pr list", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "gh pr list", "decision": "approved", "timestamp": "2026-12-13T10:00:00Z", "tool": "claude-code"}
+{"command": "gh pr merge 12", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "gh pr merge 12", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "cat .env", "decision": "denied", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "docker ps", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "docker ps", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "docker ps", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "kubectl get pods", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "kubectl get pods", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "kubectl get pods", "decision": "approved", "timestamp": "2026-12-12T10:00:00Z", "tool": "claude-code"}
+{"command": "kubectl delete pod api-0", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "npm install left-pad", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
+{"command": "npm install left-pad", "decision": "approved", "timestamp": "2026-12-11T10:00:00Z", "tool": "claude-code"}
+{"command": "npm publish", "decision": "approved", "timestamp": "2026-12-10T10:00:00Z", "tool": "claude-code"}
