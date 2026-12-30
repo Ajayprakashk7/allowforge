@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh pr list:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git status:*)",
+      "Bash(kubectl get pods -n staging)",
+      "Bash(ls:*)",
+      "Bash(npm run build)",
+      "Bash(npm test:*)"
+    ],
+    "ask": [
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(git push:*)",
+      "Bash(python3:*)"
+    ],
+    "deny": [
+      "Bash(rm:*)"
+    ]
+  }
+}

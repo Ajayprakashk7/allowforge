@@ -1,0 +1,7 @@
+# Fictional Codex config for the example in this directory.
+# allowforge does not emit Codex config yet (see ISSUES.md); this file shows
+# where the approval posture lives, and rules/allowforge.rules shows the
+# hand-mapped equivalent of the proposed allow rules from report.md.
+# Verify key names against your installed Codex version before use.
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"

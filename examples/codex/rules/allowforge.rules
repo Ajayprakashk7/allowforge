@@ -1,0 +1,61 @@
+# Hand-mapped from the allowforge report in ../report.md (fictional data).
+# Each prefix_rule mirrors one proposed allow rule; dangerous shapes from
+# the report (git push, docker compose down, terraform destroy,
+# npm install) deliberately get no rule, so they keep prompting.
+# Verify the rules-file format against your installed Codex version.
+
+prefix_rule(
+    pattern = ["git", "status"],
+    decision = "allow",
+    justification = "14x in history, read-only (allowforge replay-proven)",
+    match = ["git status", "git status --short"],
+    not_match = ["git push origin main"],
+)
+
+prefix_rule(
+    pattern = ["cargo", "test"],
+    decision = "allow",
+    justification = "8x in history, workspace-write build/test tool",
+    match = ["cargo test"],
+    not_match = ["cargo publish"],
+)
+
+prefix_rule(
+    pattern = ["git", "diff"],
+    decision = "allow",
+    justification = "7x in history, read-only",
+    match = ["git diff"],
+    not_match = ["git push origin main"],
+)
+
+prefix_rule(
+    pattern = ["ls"],
+    decision = "allow",
+    justification = "6x in history, read-only",
+    match = ["ls crates/api/src"],
+    not_match = ["ls ~/.ssh"],
+)
+
+prefix_rule(
+    pattern = ["cargo", "build"],
+    decision = "allow",
+    justification = "5x in history, workspace-write build tool",
+    match = ["cargo build"],
+    not_match = ["cargo publish"],
+)
+
+prefix_rule(
+    pattern = ["cat", "Cargo.toml"],
+    decision = "allow",
+    justification = "exact command only; Bash(cat:*) wildcard refused as too broad",
+    match = ["cat Cargo.toml"],
+    not_match = ["cat .env"],
+)
+
+prefix_rule(
+    pattern = ["terraform", "plan"],
+    decision = "allow",
+    justification = "3x in history, read-only plan (plan -destroy classifies irreversible)",
+    match = ["terraform plan"],
+    not_match = ["terraform destroy"],
+)
